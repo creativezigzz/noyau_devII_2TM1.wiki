@@ -2,24 +2,39 @@
 
 ![](https://i.goopics.net/r93vvj.jpg)
 
-## Texte descriptif
-Chaque utilisateur de l’application aura l’occasion de faire partie de plusieurs channels afin d’y
-envoyer des messages visibles pour le reste des utilisateurs également présent sur ces derniers.
+## Texte descriptif diagramme UML
 
-Un channel sera obligatoirement composé d’un ou plusieurs admins pour permettre une gestion du
-chat etc.
+Le classe user et permission on été implémentée par le groupe s’occupant de la gestions de utilisateurs.
+Notre groupe implémente donc 5 classes: Message, Channel, Team, Group et PrivateConversation. 
 
-En cas de suppression d’un channel (par un admin), tous les messages qu’ont envoyés les utilisateurs
-sur ce channel seront supprimés.
+### Channel:
+* send_to_db: envois l’objet Channel sous forme d’un dictionnaire à la DB
+* add_member : ajoute un membre dans la liste channel_membres et update le channel en la db 
+* remove_member : supprime un membre de la liste channel_membres et update le channel en db
 
-La création de catégories, un regroupement de channel, sera également possible pour plus
-d’organisation. Comme les messages, on devrait pouvoir supprimer tous les channels liés à cette
-catégorie si cette dernière venait à disparaitre.
+### Message:
+* db_formating: permet de mettre l’objet message dans le format de la db afin de l’envoyer à la db
+* send_to_db: permet d’envoyer le message à la db
+* update_msg(new_msg): permet de remplacer la variable msg de l’objet message par un nouveau message (une string).
+* delete_db(): supprime le message de la db.
 
-Pour ce qui est des messages, les utilisateurs pourront également envoyer et recevoir des messages
-personnels.
+### PrivateConversation:
+* update_last_message: Permet de voir quand le dernier message a été envoyé.
+* send_conversation_on_db: Permet d’enregistrer les messages de la discussion dans la base de donnée.
+* get_message_from_dv: Permet de récupérer les messages qui ont été enregistrés en base de données pour pouvoir les afficher dans la discussion.
+* add_member : ajoute un membre dans une discussion privée.
+* remove_member : supprime un membre dans une discussion privée.
 
-Ils peuvent également (en BONUS) envoyé des types différents de message (Ex : Vidéo, image, texte)
+### Team:
+* add_channel_to_current_team: Permet d’ajouter un channel dans l’équipe dans laquelle nous nous trouvons. 
+* add_channel_on_db: Permet d’enregistrer le nouveau channel dans la base de données.
+* add_member: Permet d’ajouter des membres dans une équipe.
+* remove_member: Permet de supprimer des membres d’une équipe.
+* delete channel: Permet de supprimer un channel existant.
+* add_group: Permet de créer un nouveau groupe dans la team
+* is_admin_team: permet de vérifier si un utilisateur est un administrateur de la team
+* is_member_team: permet de vérifier si un utilisateur est un mebre de la team
 
-Les messages pourront également être modifié ou supprimé et seront mis en avant avec une
-variable : IsEdited mise à True ou False selon l’état du message.
+
+### Group:
+* Pas de méthode pour cette classe. Un groupe identifie un ou plusieurs channel(s).
