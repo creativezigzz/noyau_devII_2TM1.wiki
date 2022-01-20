@@ -6,5 +6,5 @@
 * [Cahier des charges](https://github.com/creativezigzz/noyau_devII_2TM1/wiki/Cahier-des-charges)
 * [MVP](https://github.com/creativezigzz/noyau_devII_2TM1/wiki/MVP)
 # Schémas
-* [Diagramme d'architecture](https://github.com/LouisLombaert/projet_python/wiki/Diagramme-d'architecture)
+* [Diagramme d'architecture](https://github.com/creativezigzz/noyau_devII_2TM1/wiki/Diagramme-d'architecture)
 * [Diagramme UML](https://github.com/LouisLombaert/projet_python/wiki/Diagramme-UML)
