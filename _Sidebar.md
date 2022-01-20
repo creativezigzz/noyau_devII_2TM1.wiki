@@ -1,7 +1,7 @@
 # Liens
 * [Home](https://github.com/LouisLombaert/projet_python/wiki)
 # Gestion du projet
-* [Répartition du travail](https://github.com/LouisLombaert/projet_python/wiki/Repartition-du-travail)
+* [Répartition du travail](https://github.com/creativezigzz/noyau_devII_2TM1/wiki/Repartition-du-stravail)
 # Réalisation du projet
 * [Cahier des charges](https://github.com/LouisLombaert/projet_python/wiki/Cahier-des-charges)
 * [MVP](https://github.com/LouisLombaert/projet_python/wiki/MVP)
