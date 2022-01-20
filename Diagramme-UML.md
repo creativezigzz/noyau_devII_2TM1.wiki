@@ -1,6 +1,6 @@
 # Diagramme UML
 
-![](https://i.goopics.net/r93vvj.jpg)
+![](https://i.goopics.net/9f1j8g.png)
 
 ## Texte descriptif diagramme UML
 
