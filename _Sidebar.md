@@ -3,7 +3,7 @@
 # Gestion du projet
 * [Répartition du travail](https://github.com/creativezigzz/noyau_devII_2TM1/wiki/Repartition-du-stravail)
 # Réalisation du projet
-* [Cahier des charges](https://github.com/LouisLombaert/projet_python/wiki/Cahier-des-charges)
+* [Cahier des charges](https://github.com/creativezigzz/noyau_devII_2TM1/wiki/Cahier-des-charges)
 * [MVP](https://github.com/LouisLombaert/projet_python/wiki/MVP)
 # Schémas
 * [Diagramme d'architecture](https://github.com/LouisLombaert/projet_python/wiki/Diagramme-d'architecture)
