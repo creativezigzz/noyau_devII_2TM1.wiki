@@ -5,4 +5,7 @@
 ## Vincent Brichant
 Test de la méthode init, is_member_team et is_admin_team de la classe Team
 
-Le premier tableau concerne juste l'init et le second concerne juste is_admin_team et is_membner_team.
+Le premier tableau concerne l'init.
+![](https://github.com/creativezigzz/noyau_devII_2TM1/blob/VinsPerso-changementDataFormats/IMG/Test_vincent1.PNG)
+le second concerne is_admin_team et is_membner_team.
+![](https://github.com/creativezigzz/noyau_devII_2TM1/blob/VinsPerso-changementDataFormats/IMG/Test_vincent2.PNG)
