@@ -9,3 +9,7 @@ Le premier tableau concerne l'init.
 ![](https://github.com/creativezigzz/noyau_devII_2TM1/blob/VinsPerso-changementDataFormats/IMG/Test_vincent1.PNG)
 le second concerne is_admin_team et is_membner_team.
 ![](https://github.com/creativezigzz/noyau_devII_2TM1/blob/VinsPerso-changementDataFormats/IMG/Test_vincent2.PNG)
+
+## Nathan Grégoire
+Tests de 3 méthodes de la class Message. __init__(), db_formating et update_msg. Notre premier test effectue des tests sur la methode __init__(), le second vérifie si le format des Messages a enregistrer en base de donnée est correcte et le dernier vérifie que le message modifié est correct et enregistrer dans la variable msg par défault.
+![](https://i.goopics.net/i6ex6b.jpg)
