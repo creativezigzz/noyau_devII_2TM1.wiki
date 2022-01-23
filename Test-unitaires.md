@@ -8,6 +8,11 @@ Test de la méthode init, is_member_team et is_admin_team de la classe Team
 Le premier tableau concerne l'init.
 ![](https://github.com/creativezigzz/noyau_devII_2TM1/blob/VinsPerso-changementDataFormats/IMG/Test_vincent1.PNG)
 le second concerne is_admin_team et is_membner_team.
+
+is_member_team vérifie si l'utilisateur mis en paramètre fait partie des participant de la Team
+
+is_admin_team vérifie si l'utilisateur mis en paramètre fait partie des admin de la Team
+
 ![](https://github.com/creativezigzz/noyau_devII_2TM1/blob/VinsPerso-changementDataFormats/IMG/Test_vincent2.PNG)
 
 ## Nathan Grégoire
